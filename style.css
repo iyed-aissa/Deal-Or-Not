@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./img/background.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: absolute;
+  top: 0;
+}
+
+.left-container {
+  left: 0;
+  overflow: hidden;
+}
+
+.left-container > div {
+  position: relative;
+  left: 0;
+}
+
+.right-container > div {
+  position: relative;
+  right: 0;
+}
+
+.right-container {
+  right: 0;
+  overflow: hidden;
+}
+
+.container div {
+  flex: 1;
+
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 10px rgb(0, 0, 0);
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+}
+
+.left-container .lightBlue {
+  background-image: linear-gradient(45deg, #f5ffff, #20bebe);
+}
+
+.left-container .blue {
+  background-image: linear-gradient(45deg, #636697, #0f199d);
+}
+
+.right-container .orange {
+  background-image: linear-gradient(45deg, #e69752, #eab78a);
+}
+
+.right-container .red {
+  background-image: linear-gradient(45deg, #ff4b2b, #ff416c);
+}
+.right-container .green {
+  background-image: linear-gradient(45deg, #96c93d, #a8bd83);
+}
+
+.center-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-image: linear-gradient(45deg, #f5ffff5e, #20bebea2);
+  border-radius: 10px;
+  border: 3px solid white;
+  display: grid;
+  place-items: center;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  padding: 10px;
+}
+
+.box {
+  width: 100%;
+  height: 100%;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.box img {
+  width: 100%;
+}
+
+.box:hover {
+  scale: 1.1;
+}
+
+.box-number {
+  position: absolute;
+  font-size: 2.5vw;
+  color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -10%);
+  font-family: sans-serif;
+}
+
+@media (max-width: 1000px) {
+  .container div {
+    font-size: 14px !important;
+  }
+}
