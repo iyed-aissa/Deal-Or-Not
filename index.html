@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Deal Or Not</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body onload="restart()">
     <div class="container left-container">
       <div class="lightBlue gift"><span>0.1DT</span></div>
       <div class="lightBlue gift"><span>قفة سعف</span></div>
@@ -35,32 +35,12 @@
       <div class="red gift"><span>300.000DT</span></div>
       <div class="green gift"><span>1.000.000DT</span></div>
     </div>
-    <div class="center-container" id="center-container">
-      <!-- <img class="box" src="./img/1.png" alt="1" />
-      <img class="box" src="./img/2.png" alt="1" />
-      <img class="box" src="./img/3.png" alt="1" />
-      <img class="box" src="./img/4.png" alt="1" />
-      <img class="box" src="./img/5.png" alt="1" />
-      <img class="box" src="./img/6.png" alt="1" />
-      <img class="box" src="./img/7.png" alt="1" />
-      <img class="box" src="./img/8.png" alt="1" />
-      <img class="box" src="./img/9.png" alt="1" />
-      <img class="box" src="./img/10.png" alt="1" />
-      <img class="box" src="./img/11.png" alt="1" />
-      <img class="box" src="./img/12.png" alt="1" />
-      <img class="box" src="./img/13.png" alt="1" />
-      <img class="box" src="./img/14.png" alt="1" />
-      <img class="box" src="./img/15.png" alt="1" />
-      <img class="box" src="./img/16.png" alt="1" />
-      <img class="box" src="./img/17.png" alt="1" />
-      <img class="box" src="./img/18.png" alt="1" />
-      <img class="box" src="./img/19.png" alt="1" />
-      <img class="box" src="./img/20.png" alt="1" />
-      <img class="box" src="./img/21.png" alt="1" />
-      <img class="box" src="./img/22.png" alt="1" />
-      <img class="box" src="./img/23.png" alt="1" />
-      <img class="box" src="./img/24.png" alt="1" /> -->
+    <div class="center-container" id="center-container"></div>
+    <div id="screen-container">
+      <p id="msgTitle">You're Welcomes</p>
+      <p id="msg">Choose your box</p>
     </div>
+    <div id="yourBox"></div>
 
     <script src="script.js"></script>
   </body>

@@ -2,6 +2,7 @@
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  font-family: Arial, sans-serif;
 }
 
 html,
@@ -57,7 +58,6 @@ body {
   box-shadow: 0 0 10px rgb(0, 0, 0);
   font-size: 2.5rem;
   font-weight: bold;
-  font-family: Arial, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -111,6 +111,8 @@ body {
 
 .box:hover {
   scale: 1.1;
+  animation-name: shake;
+  animation-duration: 0.5s;
 }
 
 .box-number {
@@ -123,8 +125,107 @@ body {
   font-family: sans-serif;
 }
 
+#screen-container {
+  width: 50%;
+  height: 80%;
+  background-color: #ffffff;
+  /* border: 5px solid black; */
+  border-radius: 5px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: 0.5s;
+}
+
+#screen-container #msgTitle {
+  font-weight: bold;
+  font-size: 2.5vw;
+}
+
+#screen-container #btn {
+  background-color: transparent;
+  padding: 1vh 2vw;
+  border: 5px solid green;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+#screen-container #btn:hover {
+  background-color: green;
+  color: white;
+  scale: 1.1;
+}
+
+#yourBox {
+  position: absolute;
+  border-radius: 5px;
+  bottom: 0;
+  scale: 0.7;
+}
+
+#yourBox img {
+  width: 8vw;
+}
+
+.btn {
+  background-color: transparent;
+  padding: 1vh 2vw;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.yes {
+  border: 5px solid green;
+}
+
+.no {
+  background-color: transparent;
+  padding: 1vh 2vw;
+  border: 5px solid red;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.yes:hover {
+  background-color: green;
+  color: white;
+  scale: 1.1;
+}
+
+.no:hover {
+  background-color: red;
+  color: white;
+  scale: 1.1;
+}
 @media (max-width: 1000px) {
   .container div {
     font-size: 14px !important;
+  }
+  #yourBox {
+    position: absolute;
+    border-radius: 5px;
+    bottom: 0;
+    scale: 0.5;
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 0;
+  }
+  25% {
+    rotate: 2deg;
+  }
+  50% {
+    rotate: 0;
+  }
+  75% {
+    rotate: -2deg;
+  }
+  100% {
+    rotate: 0;
   }
 }
